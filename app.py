@@ -35,7 +35,7 @@ DATA_CSV_PATH = str(DATA_DIR / "house_data.csv")
 # ── Web App Page Settings ────────────────────────────────────────────────
 # Streamlit app ka title, tab icon aur layout wide kar rahe hain
 st.set_page_config(
-    page_title="🏠 AI_powered House Price Predictor",
+    page_title=" AI_powered House Price Predictor",
     page_icon="🏠",
     layout="wide",
     initial_sidebar_state="expanded",
