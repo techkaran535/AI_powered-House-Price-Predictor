@@ -27,6 +27,8 @@ zenml>=0.55
 # PDF report generation (for "Download report" feature)
 fpdf>=1.7.2
 
+geopy
+
 # Development utilities
 # jupyterlab>=4.0      # uncomment for EDA notebooks
 # notebook>=7.0        # uncomment for EDA notebooks
